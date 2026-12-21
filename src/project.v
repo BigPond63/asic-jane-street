@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2024 Your Name
+ * Copyright (c) 2024
  * SPDX-License-Identifier: Apache-2.0
  *
  * Top level: host interface + TX/RX FIFOs + VLIW engine + pin banks.
